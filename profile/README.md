@@ -1,15 +1,27 @@
 <div align="center">
 
-<img src="logo.png" alt="Nyquest" width="140" style="border-radius:24px;margin-bottom:1rem;" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/nyquest-wordmark-dark.svg">
+  <img src="brand/nyquest-wordmark-light.svg" alt="Nyquest" width="232" height="56">
+</picture>
 
-# nyquest<span>.ai</span>
+<br />
+<br />
 
-### Every model. One place. Fewer tokens.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/eyebrow-dark.svg">
+  <img src="brand/eyebrow-light.svg" alt="Multi-model AI platform">
+</picture>
 
-[![Site](https://img.shields.io/badge/nyquest.ai-live-4fd1c5?style=flat-square)](https://nyquest.ai)
-[![App](https://img.shields.io/badge/app.nyquest.ai-chat-4fd1c5?style=flat-square)](https://app.nyquest.ai)
-[![Docs](https://img.shields.io/badge/docs.nyquest.ai-reference-4fd1c5?style=flat-square)](https://docs.nyquest.ai)
-[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-c084fc?style=flat-square)](https://github.com/Nyquest-ai/nyquest-claude-mcp)
+# Hundreds of models. One API.
+
+Route prompts, compare answers, and track costs across AI providers.<br />
+Build with the API or start in the Nyquest workspace.
+
+[![Site](https://img.shields.io/badge/nyquest.ai-live-2349ce?style=flat-square&labelColor=091935)](https://nyquest.ai)
+[![App](https://img.shields.io/badge/app.nyquest.ai-chat-2349ce?style=flat-square&labelColor=091935)](https://app.nyquest.ai)
+[![Docs](https://img.shields.io/badge/docs.nyquest.ai-reference-2349ce?style=flat-square&labelColor=091935)](https://docs.nyquest.ai)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-2349ce?style=flat-square&labelColor=091935)](https://github.com/Nyquest-ai/nyquest-claude-mcp)
 
 </div>
 
